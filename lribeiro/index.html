@@ -1,29 +1,36 @@
-<!DOCTYPE html>
-<html lang="pt">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Apresentação - L. Ribeiro</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Um layout simples e clean para sites.">
+  <title>Meu site</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>L. Ribeiro</h1>
-    <p>Estagiário de Programação</p>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#" aria-label="Meu site">2º SGT Torres</a>
+    </div>
   </header>
 
-  <main>
-    <section class="apresentacao">
-      <img src="assets/Foto Catalogo.jpg" alt="Foto de apresentação de L. Ribeiro">
-      <div>
-        <h2>Sobre mim</h2>
-        <p>Olá! Sou o L. Ribeiro, tenho 40 anos e sou iniciante na programação. Estou aprendendo HTML, Git e GitHub, desenvolvendo minhas habilidades e aprendendo a trabalhar em equipe. Estou motivado a aprender, evoluir e superar desafios. </p>
-      </div>
-    </section>
+  <main class="container main-content">
+    <h1>Bem-vindo ao meu Site pessoal</h1>
+    <p>Olá! Sou L. Ribeiro, tenho 40 anos e sou iniciante na programação. Estou aprendendo HTML, Git e GitHub, desenvolvendo minhas habilidades e aprendendo a trabalhar em equipe.
+
+Estou motivado a aprender, evoluir e superar desafios.</p>
+    <figure class="image-card">
+      <img
+        src="./assets/Foto Catalogo.jpg"
+        alt="Pessoa observando o pôr do sol sobre a cidade"
+      >
+    </figure>
   </main>
 
-  <footer>
-    <p>Desenvolvido por L. Ribeiro — Turma 2</p>
-  </footer>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Meu site. Todos os direitos reservados.</p>
+    </div>
+    </footer>
 </body>
 </html>
