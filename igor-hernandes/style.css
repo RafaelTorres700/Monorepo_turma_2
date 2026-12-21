@@ -1,0 +1,34 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+ 
+img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+h1 {
+  width: fit-content;
+  margin: 16px auto;
+  padding: 12px 28px;
+  background: #111;
+  color: white;
+  border-radius: 999px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  position: sticky;
+  top: 16px;
+}
+.icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 0;
+  margin: 0 8px;
+}
+
+footer {
+  font-size: 9px;
+  color: #666;
+  margin-top: 40px;
+}
