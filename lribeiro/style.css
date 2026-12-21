@@ -19,7 +19,7 @@ footer {
   background-color: #a8d5ff;
   padding: 20px;
   display: flex;
-  flex-direction: column; /* Empilha e centraliza itens do header/footer */
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   gap: 6px;
@@ -68,6 +68,6 @@ main {
   display: block;
   width: auto;
   max-width: 100%;
-  height: auto; /* Tamanho normal e proporção original, sem cortes */
+  height: auto;
   border-radius: 16px;
 }
