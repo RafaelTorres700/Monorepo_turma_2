@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header, footer {
+    background-color: #add8e6;
+    padding: 20px;
+}
+
+main {
+    flex: 1;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+p {
+    line-height: 1.6;
+}
